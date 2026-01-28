@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AQ-Tech | Building Smart Digital Solutions</title>
+    <meta name="description" content="AQ-Tech: Professional Web, Software, and Mobile App Development.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aqtech.com/">
+    <meta property="og:title" content="AQ-Tech | Building Smart Digital Solutions">
+    <meta property="og:description" content="AQ-Tech: Professional Web, Software, and Mobile App Development.">
+    <meta property="og:image" content="logo.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://aqtech.com/">
+    <meta property="twitter:title" content="AQ-Tech | Building Smart Digital Solutions">
+    <meta property="twitter:description" content="AQ-Tech: Professional Web, Software, and Mobile App Development.">
+    <meta property="twitter:image" content="logo.png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <img src="logo.png" alt="AQ-Tech Logo">
+            </div>
+            <div class="spinner"></div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo"><img src="logo.png" alt="AQ-Tech Logo" class="logo-img">AQ<span
+                    class="highlight">-Tech</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="nav-btn">Contact Us</a></li>
+            </ul>
+            <div class="theme-toggle" id="themeToggle" title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content hidden">
+            <h1>Building Smart Digital Solutions for <span class="text-gradient">Modern Businesses</span></h1>
+            <p>We transform ideas into powerful, scalable technologies. From web platforms to mobile apps, AQ-Tech is
+                your partner in digital innovation.</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-primary">Get a Quote</a>
+                <a href="#portfolio" class="btn btn-outline">View Our Work</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header hidden">
+                <h2>Our Services</h2>
+                <div class="line"></div>
+                <p>High-performance solutions tailored to your growth.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card hidden">
+                    <div class="icon-box">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Web Design & Dev</h3>
+                    <p>Responsive, SEO-friendly websites built with modern frameworks. We focus on speed, aesthetics,
+                        and user conversion.</p>
+                </div>
+
+                <div class="service-card hidden">
+                    <div class="icon-box">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Software Development</h3>
+                    <p>Custom software solutions to streamline your business operations. Scalable, secure, and built for
+                        performance.</p>
+                </div>
+
+                <div class="service-card hidden">
+                    <div class="icon-box">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile App Dev</h3>
+                    <p>Native and cross-platform mobile applications for iOS and Android that deliver exceptional user
+                        experiences.</p>
+                </div>
+
+                <div class="service-card hidden">
+                    <div class="icon-box">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Consultation & More</h3>
+                    <p>Expert IT consultation and a wide range of additional services. We're not limited to what's
+                        listed—let's discuss your unique needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section bg-light">
+        <div class="container">
+            <div class="section-header hidden">
+                <h2>Featured Projects</h2>
+                <div class="line"></div>
+                <p>A glimpse into our innovative work.</p>
+            </div>
+
+            <div class="portfolio-filters hidden">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="app">Mobile App</button>
+                <button class="filter-btn" data-filter="software">Software</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="project-card hidden" data-category="web">
+                    <div class="project-img">
+                        <img src="jb-jewellers.png" alt="JB Jewellers" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>JB Jewellers</h3>
+                        <p>A luxurious e-commerce platform for fine jewelry, featuring a sleek gold and black design.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card hidden" data-category="web">
+                    <div class="project-img">
+                        <img src="meem-ecommerce.png" alt="Meem E-Commerce" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Meem E-Commerce</h3>
+                        <p>Your one-stop online shop for household essentials like cooking oil, flour, soap, and more.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card hidden" data-category="app">
+                    <div class="project-img">
+                        <img src="m-hike.png" alt="M-Hike App" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>M-Hike</h3>
+                        <p>The ultimate hiking companion app with offline maps, trail tracking, and nature goodness.</p>
+                    </div>
+                </div>
+
+                <div class="project-card hidden" data-category="app">
+                    <div class="project-img">
+                        <img src="m-expense.png" alt="M-Expense App" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>M-Expense</h3>
+                        <p>A smart personal finance tracker to help you monitor expenses and budget effectively.</p>
+                    </div>
+                </div>
+
+                <div class="project-card hidden" data-category="software">
+                    <div class="project-img">
+                        <img src="wise-hardware.png" alt="Wise Hardware System" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Wise Hardware</h3>
+                        <p>Customer-facing digital catalog displaying hardware products for easy browsing and
+                            purchasing.</p>
+                    </div>
+                </div>
+
+                <div class="project-card hidden" data-category="software">
+                    <div class="project-img">
+                        <img src="muzaffars-takeaway.png" alt="Muzaffars Takeaway" loading="lazy">
+                    </div>
+                    <div class="project-info">
+                        <h3>Muzaffars Takeaway</h3>
+                        <p>Interactive software displaying the full restaurant menu, allowing customers to order
+                            directly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container about-container">
+            <div class="about-text hidden">
+                <h2>About AQ-Tech</h2>
+                <div class="line-left"></div>
+                <p class="lead">We are a team of innovators, developers, and strategists committed to technical
+                    excellence.</p>
+                <p>At AQ-Tech, we believe technology should be an enabler, not a hurdle. Our mission is to provide
+                    reliable, cutting-edge digital solutions that empower businesses to scale efficiently.</p>
+                <ul class="values-list">
+                    <li><i class="fas fa-check-circle"></i> Innovation at our core</li>
+                    <li><i class="fas fa-check-circle"></i> Client-centric approach</li>
+                    <li><i class="fas fa-check-circle"></i> Reliable & Scalable Code</li>
+                </ul>
+            </div>
+            <div class="about-image hidden">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80"
+                    alt="AQ-Tech Team" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section bg-light" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item hidden">
+                    <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                    <div class="stat-number" data-target="20">0</div>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item hidden">
+                    <div class="stat-icon"><i class="fas fa-smile-beam"></i></div>
+                    <div class="stat-number" data-target="15">0</div>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-item hidden">
+                    <div class="stat-icon"><i class="fas fa-code-branch"></i></div>
+                    <div class="stat-number" data-target="5">0</div>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item hidden">
+                    <div class="stat-icon"><i class="fas fa-file-code"></i></div>
+                    <div class="stat-number" data-target="10000">0</div>
+                    <p>Lines of Code</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+        <div class="container">
+            <div class="section-header hidden">
+                <h2>Frequently Asked Questions</h2>
+                <div class="line"></div>
+                <p>Common questions about our services and process.</p>
+            </div>
+
+            <div class="faq-container hidden">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How long does it take to build a website?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The timeline varies based on complexity. A standard business website typically takes 2-4
+                            weeks, while complex web applications can take 8-12 weeks.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you provide hosting and domain services?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We can handle full deployment, including domain registration, secure hosting, and SSL
+                            certificates to ensure your site is live and secure.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can you update my existing website?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. We can modernize your existing site, improve its performance, and make it
+                            mobile-responsive without losing your SEO rankings.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is your pricing model?</h3>
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We work on a project basis, offering custom quotes tailored to your specific needs and
+                            budget. Contact us for a free consultation and estimate.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section bg-dark">
+        <div class="container">
+            <div class="section-header hidden">
+                <h2>Get In Touch</h2>
+                <div class="line"></div>
+                <p>Ready to start your project? Let's talk.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info hidden">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact.aqtech@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+260 976 807 680</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Lusaka, Zambia</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/AQTechOfficial" target="_blank" rel="noopener"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/aqtech_official/" target="_blank" rel="noopener"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/260976807680" target="_blank" rel="noopener"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form hidden" action="https://api.web3forms.com/submit" method="POST"
+                    id="contactForm">
+                    <!-- Web3Forms Access Key - Get yours at https://web3forms.com -->
+                    <input type="hidden" name="access_key" value="e3e244e6-abdf-42be-a8f9-60b4ba97fcec">
+                    <input type="hidden" name="subject" value="New Contact Form Submission - AQ-Tech">
+                    <input type="hidden" name="from_name" value="AQ-Tech Website">
+                    <input type="hidden" name="redirect" value="">
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 AQ-Tech. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#home">Privacy Policy</a>
+                <a href="#home">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot Widget -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <div class="chatbot-header">
+            <div class="chatbot-title">
+                <i class="fas fa-robot"></i>
+                <span>AQ-Tech Assistant</span>
+            </div>
+            <button class="chatbot-close" id="chatbotClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="chat-message bot-message">
+                <p>👋 Hi there! I'm the AQ-Tech assistant. How can I help you today?</p>
+            </div>
+        </div>
+        <div class="chatbot-input-area">
+            <input type="text" id="chatbotInput" placeholder="Type your message..." autocomplete="off">
+            <button id="chatbotSend">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <button class="chatbot-toggle" id="chatbotToggle" title="Chat with us" aria-label="Open Chatbot">
+        <i class="fas fa-comment-dots"></i>
+        <i class="fas fa-times"></i>
+    </button>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop" title="Back to Top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
